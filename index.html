@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffd6e2" />
+  <title>For Kishmish 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="photos/us.jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-slide="0">
+  <div id="app">
+    <!-- fairy lights -->
+    <div class="lights" id="lights" aria-hidden="true">
+      <svg class="wire" viewBox="0 0 100 44" preserveAspectRatio="none">
+        <path d="M0 6 Q25 50 50 6 Q75 50 100 6" />
+      </svg>
+    </div>
+
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <main class="content">
+      <!-- 0 · Envelope -->
+      <section class="screen active" data-i="0">
+        <div class="envelope-wrap">
+          <button class="envelope" id="envelope" aria-label="Open the letter">
+            <span class="env-back"></span>
+            <span class="letter">
+              <span class="letter-to">For Kishmish</span>
+              <span class="letter-from">from your Kaju</span>
+            </span>
+            <span class="env-front"></span>
+            <span class="env-flap"></span>
+            <span class="seal">💗</span>
+          </button>
+          <p class="tap-hint">tap the letter to open 💌</p>
+        </div>
+      </section>
+
+      <!-- 1 · Liked each other -->
+      <section class="screen" data-i="1">
+        <div class="card">
+          <p class="kicker">Chapter 1 · The beginning</p>
+          <h2>We both liked each other…</h2>
+          <p>…but neither of us knew the other felt the same. So we just kept playing badminton on our little road 🏸</p>
+          <button class="next">Next 🏸</button>
+        </div>
+      </section>
+
+      <!-- 2 · Marriage hint -->
+      <section class="screen" data-i="2">
+        <div class="card">
+          <p class="kicker">Chapter 2 · A little hint</p>
+          <h2>Then one day, between rallies…</h2>
+          <p>I said a few words about marriage, almost as a joke… and you understood exactly what I meant 🙈</p>
+          <button class="next">Next 🏸</button>
+        </div>
+      </section>
+
+      <!-- 3 · The phone -->
+      <section class="screen" data-i="3">
+        <div class="card card-phone">
+          <p class="kicker">Chapter 3 · 19 December 2023</p>
+          <h2 class="sm">The very next day, you turned your phone to me…</h2>
+          <div class="phone-scene">
+            <div class="phone-mock" id="phoneMock">
+              <div class="phone-notch"></div>
+              <div class="phone-bar"><span>Kishmish 📱</span><span>→ Kaju</span></div>
+              <div class="phone-screen">
+                <p class="typed" id="typed"></p>
+              </div>
+              <div class="paw"></div>
+            </div>
+          </div>
+          <button class="reveal" id="revealBtn">What did Kaju do? 👀</button>
+          <div class="smiled" id="smiled">
+            <p class="smiled-big">…and I smiled 😊</p>
+            <p>That smile was the best <b>yes</b> of my life.</p>
+          </div>
+          <button class="next hidden" id="phoneNext">Next 🏸</button>
+        </div>
+      </section>
+
+      <!-- 4 · Photo -->
+      <section class="screen" data-i="4">
+        <div class="card card-photo">
+          <p class="kicker">Chapter 4 · Three years later</p>
+          <div class="polaroid">
+            <span class="tape"></span>
+            <img src="photos/us.jpg" alt="Kaju and Kishmish" />
+            <span class="polaroid-cap">Kaju &amp; Kishmish ✨</span>
+          </div>
+          <p>We talked endlessly, laughed a lot, and being with you has been the happiest part of my life.</p>
+          <button class="next">Next 🏸</button>
+        </div>
+      </section>
+
+      <!-- 5 · My turn -->
+      <section class="screen" data-i="5">
+        <div class="card">
+          <p class="kicker">Chapter 5 · My turn</p>
+          <h2>Kishmish…</h2>
+          <p>This relationship means everything to me, and I truly respect our bond. It is the most valuable thing I have.</p>
+          <p>On 19 December, you asked me.<br /><b>This anniversary, it's my turn to ask…</b></p>
+          <button class="next">Go on… 💗</button>
+        </div>
+      </section>
+
+      <!-- 6 · The question -->
+      <section class="screen" data-i="6">
+        <div class="card card-question">
+          <h1 class="question">Kishmish,<br />will you choose me again?</h1>
+          <div class="answers" id="answers">
+            <button class="yes" id="yesBtn">Yes 💖</button>
+            <button class="no" id="noBtn">No</button>
+          </div>
+          <p class="footnote">(smiling also counts as a yes 😉)</p>
+        </div>
+      </section>
+
+      <!-- 7 · Celebration -->
+      <section class="screen" data-i="7">
+        <div class="card card-celebrate">
+          <h1 class="yay">Yayyy! 💖</h1>
+          <div class="polaroid small">
+            <img src="photos/us.jpg" alt="Kaju and Kishmish" />
+            <span class="polaroid-cap">Kaju ❤️ Kishmish · since 19.12.2023</span>
+          </div>
+          <p class="counter"><span id="days">0</span> days together, and counting</p>
+          <p class="forever">You are mine for the rest of my life.</p>
+          <p class="sign">— your Kaju</p>
+          <button class="replay" id="replay">↺ watch again</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- the badminton court: always at the bottom -->
+    <div class="court" id="court" data-scene="0" aria-hidden="true">
+      <div class="ground"></div>
+      <div class="net"><span class="pole l"></span><span class="mesh"></span><span class="pole r"></span></div>
+      <div class="bear kishmish" id="kishmish" data-hold="racket">
+        <div class="thought">❤️</div>
+        <div class="bubble"></div>
+        <div class="bear-art"></div>
+        <span class="tag">Kishmish</span>
+      </div>
+      <div class="bear kaju" id="kaju" data-hold="racket">
+        <div class="cloud">🌧️</div>
+        <div class="thought">❤️</div>
+        <div class="bubble"></div>
+        <div class="bear-art"></div>
+        <span class="tag">Kaju</span>
+      </div>
+      <div class="hug-heart">💞</div>
+      <div class="shuttle" id="shuttle">
+        <svg viewBox="0 0 30 18"><path d="M1 1 L19 6 L19 12 L1 17 Z" fill="#fff" stroke="#d9c7cf" stroke-width="1.2"/><path d="M5 2.5 L19 7 M5 15.5 L19 11 M3 9 L19 9" stroke="#e6d6dc" stroke-width="0.8"/><rect x="18" y="5.5" width="3" height="7" rx="1" fill="#ff8fb0"/><circle cx="23.5" cy="9" r="5" fill="#f6d39a" stroke="#d9a95e" stroke-width="1"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
